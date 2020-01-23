@@ -103,3 +103,5 @@ def index(): # definiálunk hozzá egy függvényt, amely ezt a kérést kiszolg
 ## Hasznos linkek:
 
 http://www.circuitbasics.com/raspberry-pi-i2c-lcd-set-up-and-programming/?fbclid=IwAR3Zyq8v7aUyBi1wMkGPCsGp87VH4h2lnNVsOI-S_3Rd6NxqCa7JRrFpzOM
+
+Az automata indulást a Crontab programmal csinálja. Az IP cím lekérését egy bash kóddal teszem meg.
