@@ -1,3 +1,26 @@
+```python
+# PYTHON3 ALAPCSOMAG RÉSZEI
+import os # EZ AZ OPERÁCIÓS RENDSZERREL VALÓ KOMMUNIKÁCIÓS KÖNYVTÁR
+import threading # SZENZOR PÁRHUZAMOS FUTÁSÁHOZ NYÚJT SEGÍTSÉGET
+import time # EZ AZ IDŐVEL KAPCSOLATOS ADATOK KEZELÉSE
+from datetime import datetime
+
+# WEBSERVER
+from flask import Response
+from flask import Flask
+from flask import render_template
+from flask import jsonify
+from flask import request
+
+import I2C_LCD_driver # MEGHÍVJA AZ ILLESZTŐPROGRAMOT AZ LCD KIJELZŐHÖZ
+import Adafruit_DHT # KÜLÖN MODUL A DHT KEZELÉSÉHEZ
+
+import RPi.GPIO as GPIO  # LED FÉNYVÁLTOZÁSÁHOZ SZÜKSÉGES
+import sqlite3 # OLYAN SQL PROGRAM, AMI FÁJL ALAPÚ TÁROLÁST VÉGEZ
+from sqlite3 import Error
+
+```
+
 ## Elképzelés
 
 Raspberry Pi 3 segítségével létrehozni egy hő- és páramérőt, ami valós időben érzékel és menti le az adatokat, majd egy grafikonon vizualizálja azt.
@@ -76,3 +99,7 @@ def index(): # definiálunk hozzá egy függvényt, amely ezt a kérést kiszolg
     a saved data könyvtár logokat tárol a futás közben lementett értékekről
     a template könyvtár html fileokat szolgál, amiket a felhasználó megtekinthet és használhat
     a főkönyvtárban (v4.1) találhatóak .js kiterjesztésű fileok, melyeket a böngésző lekér a html oldalakhoz
+
+## Hasznos linkek:
+
+http://www.circuitbasics.com/raspberry-pi-i2c-lcd-set-up-and-programming/?fbclid=IwAR3Zyq8v7aUyBi1wMkGPCsGp87VH4h2lnNVsOI-S_3Rd6NxqCa7JRrFpzOM
