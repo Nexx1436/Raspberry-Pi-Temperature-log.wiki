@@ -74,13 +74,6 @@ A raspi-config a raspberry pi operációs rendszerének egy előre telepített t
 fontos hogy a hálózat erőssége nagyban befolyásolja a válaszidőt!!!
 
 
-A könyvtár felépítése a következő:
-
-    v4.1 könyvtár tartalmazza a futtatáshoz szügséges fileokat.
-    docs régebbi vázlatszerű dokumentáció
-    OLD-files a projekt régebbi változatai, rengeteg kód több különböző implementációs forma
-
-
 
 Flask
 
